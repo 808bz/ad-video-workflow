@@ -1,0 +1,9 @@
+{
+  "shots": [
+    {"file":"clips/intro.mp4","start":0,"duration":2,"zoom":0.06},
+    {"file":"clips/detail.mp4","start":1,"duration":3,"zoom":0.10},
+    {"file":"clips/end.mp4","start":0,"duration":2,"zoom":0}
+  ],
+  "voice":"voice.wav",
+  "music":"music.mp3"
+}
